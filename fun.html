@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's Play | Pankaj & Sonika</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="floating-hearts"></div>
+
+<nav class="navbar">
+    <a href="index.html" class="brand">P & S ♡</a>
+    <span>A little fun zone 🎀</span>
+</nav>
+
+<main class="fun-page">
+
+    <p class="eyebrow">LESS SERIOUSNESS, MORE LAUGHTER</p>
+    <h1 class="section-title">Let's <em>Play!</em></h1>
+
+    <p class="hero-text">
+        A little fun for our favourite couple. 😂💕
+    </p>
+
+    <!-- GAME 1 -->
+    <div class="fun-card">
+        <div class="big-emoji">🤭</div>
+        <h2>Who is more likely to...</h2>
+
+        <p id="question">Steal the last bite of food? 🍕</p>
+
+        <button class="main-btn" onclick="answerGame('Pankaj Bhaiya')">
+            Pankaj Bhaiya 😂
+        </button>
+
+        <button class="main-btn" onclick="answerGame('Sonika Bhabhi')">
+            Sonika Bhabhi 😇
+        </button>
+
+        <div id="gameResult" class="result"></div>
+
+        <button class="secondary-btn" onclick="nextQuestion()">
+            Next Question ↻
+        </button>
+    </div>
+
+    <!-- GAME 2 -->
+    <div class="fun-card">
+        <div class="big-emoji">💌</div>
+        <h2>A Little Love Note</h2>
+
+        <p>Click below to discover a little reminder of your bond.</p>
+
+        <button class="main-btn" onclick="loveNote()">
+            Reveal a Note ♡
+        </button>
+
+        <div id="loveResult" class="result">
+            Your surprise is waiting...
+        </div>
+    </div>
+
+    <!-- GAME 3 -->
+    <div class="fun-card">
+        <div class="big-emoji">🎁</div>
+        <h2>One Last Surprise</h2>
+
+        <p>Ready for a little burst of happiness?</p>
+
+        <button class="main-btn" onclick="bigSurprise()">
+            Open Surprise ✨
+        </button>
+
+        <div id="surpriseResult" class="result"></div>
+    </div>
+
+</main>
+
+<div class="page-navigation">
+    <a class="back-btn" href="memories.html">← Back</a>
+    <span>04 / 05</span>
+    <a class="next-btn" href="letter.html">A Letter →</a>
+</div>
+
+</body>
+</html>
